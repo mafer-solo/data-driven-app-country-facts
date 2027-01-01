@@ -29,7 +29,7 @@ The API Key is not included in this repository. Without it the app shows "API ke
  - Data: REST Countries API v5
  - Font: Inter, SIL Open Font license (see 'Data Driven App/bin/data/fonts/Inter-License.txt')
 
-### Autor
+### Author
 Maria Fernanda Aragundi Ramos
 Second Year of Computer Science at 
 Bath Spa University 
