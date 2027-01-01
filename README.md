@@ -1,10 +1,10 @@
 # Country Facts
 Data Driven App for CodeLab II, built with openFrameworks and C++ in Xcode.
-Type a country name in English to see its flag, capital, population, currency and region. The data comes from the REST Country API (V5).
+Type a country name in English to see its flag, capital, population, currency and region. The data comes from the REST Countries API (V5).
 
 ## Features
 - Search by country name (in English), with the Search button or the Enter Key
-- Show the flag, official name, capital, population. currency and region
+- Show the flag, official name, capital, population, currency and region
 - The interface colours change with the colours of each country's flag
 - Clear messages for empty input, country not found, several matches,  connection errors and API errors
 
@@ -14,8 +14,8 @@ Type a country name in English to see its flag, capital, population, currency an
 
 ## How to run 
 1. Create a new openFrameworks project in Xcode.
-2. Replace the files in its 'src' folder with the one in Data Driven App/src.
-3. Copy 'Data Driven App/bin/data/fonts into the project's bin/data' folder.
+2. Replace the files in its 'src' folder with the ones in 'Data Driven App/src.'
+3. Copy 'Data Driven App/bin/data/fonts' into the project's bin/data' folder.
 4. In Xcode, go to Product > Scheme > Edit Scheme > Run > Arguments and add the environment variable REST_COUNTRIES_API_KEY with your own API Key.
 5. Run the project with Cmd+R.
 The API Key is not included in this repository. Without it the app shows "API key not found."
@@ -27,7 +27,7 @@ The API Key is not included in this repository. Without it the app shows "API ke
 
  ## Credits
  - Data: REST Countries API v5
- - Font: Inter, SIL Open Font license (see Data Driven App/bin/data/fonts/Inter-License.txt)
+ - Font: Inter, SIL Open Font license (see 'Data Driven App/bin/data/fonts/Inter-License.txt')
 
 ### Autor
 Maria Fernanda Aragundi Ramos
